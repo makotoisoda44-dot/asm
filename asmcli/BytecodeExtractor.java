@@ -27,7 +27,7 @@ public class BytecodeExtractor{
 			reader.accept(visitor, ClassReader.EXPAND_FRAMES);
 		}else{
 			System.err.println("使い方: バイトコード、XML名前空間を指定してください.");
-			System.err.println("ex. java BytecodeExtractor MyClass.class http://foo");
+			System.err.println("ex. java -jar asmcli.jar MyClass.class http://foo");
 		}
 	}
 }
