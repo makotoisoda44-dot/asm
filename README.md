@@ -11,3 +11,9 @@
 cd asmcli
 ./build
 ```
+## 使い方
+- バイトコード、XML名前空間を指定して実行してください。
+- 標準出力するのでリダイレクトで保存してください。
+```
+java -jar asmcli.jar MyClass.class http://foo > MyClass.class.xml
+```
