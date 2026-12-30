@@ -1,0 +1,2186 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ecore:EPackage xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="bytecode" nsURI="http://antlr2ecore/bytecode" nsPrefix="bytecode" xmi:version="2.0">
+  <eClassifiers xsi:type="ecore:EClass" name="Bytecode">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="bytecode"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="classProperty" eType="#//ClassProperty" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:classProperty"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="source" eType="#//Source" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:source"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="module" eType="#//Module" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:module"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="nestHost" eType="#//NestHost" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:nestHost"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="outerClass" eType="#//OuterClass" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:outerClass"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="classAnnotation" eType="#//ClassAnnotation" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:classAnnotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="nestMember" eType="#//NestMember" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:nestMember"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="permittedSubclass" eType="#//PermittedSubclass" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:permittedSubclass"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="innerClass" eType="#//InnerClass" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:innerClass"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="recordComponent" eType="#//RecordComponent" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:recordComponent"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="field" eType="#//Field" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:field"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="method" eType="#//Method" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:method"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ClassProperty">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="classProperty"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="version" eType="#//Version" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:version"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="access" eType="#//Access" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:access"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="signature" eType="#//Signature" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:signature"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="superName" eType="#//SuperName" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:superName"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="interface" eType="#//Interface" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:interface"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ClassAnnotation">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="classAnnotation"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="annotation" eType="#//Annotation" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:annotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typeAnnotation" eType="#//TypeAnnotation" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typeAnnotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attribute" eType="#//Attribute" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:attribute"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Version">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="version"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Version"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:version"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Access">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="access"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Access"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:access"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Name">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="name"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Name"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:name"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Signature">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="signature"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Signature"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:signature"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="SuperName">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="superName"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="SuperName"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:superName"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Interface">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="interface"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Interface"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:interface"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Descriptor">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="descriptor"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Descriptor"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:descriptor"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Visible">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="visible"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Visible"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:visible"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Annotation">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="annotation"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="visible" eType="#//Visible" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:visible"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="body" eType="#//Body" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:body"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="enum_" eType="#//Enum" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:enum_"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="annotation" eType="#//Annotation" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:annotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="array" eType="#//Array" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:array"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Body">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="body"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="value" eType="#//Value" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:value"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Enum">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="enum_"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="value" eType="#//Value" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:value"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Array">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="array"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Array"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:array"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Value">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="value"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Value"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:value"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Attribute">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="attribute"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Attribute"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:attribute"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Field">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="field"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="fieldProperty" eType="#//FieldProperty" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:fieldProperty"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="fieldAnnotation" eType="#//FieldAnnotation" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:fieldAnnotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="FieldProperty">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="fieldProperty"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="access" eType="#//Access" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:access"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="signature" eType="#//Signature" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:signature"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="value" eType="#//Value" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:value"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="FieldAnnotation">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="fieldAnnotation"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="annotation" eType="#//Annotation" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:annotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typeAnnotation" eType="#//TypeAnnotation" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typeAnnotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attribute" eType="#//Attribute" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:attribute"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TypeAnnotation">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="typeAnnotation"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typeRef" eType="#//TypeRef" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typeRef"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typePath" eType="#//TypePath" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typePath"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="visible" eType="#//Visible" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:visible"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TypeRef">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="typeRef"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="TypeRef"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:typeRef"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TypePath">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="typePath"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="TypePath"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:typePath"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="InnerClass">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="innerClass"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="outerName" eType="#//OuterName" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:outerName"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="innerName" eType="#//InnerName" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:innerName"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="access" eType="#//Access" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:access"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="OuterName">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="outerName"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="OuterName"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:outerName"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="InnerName">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="innerName"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="InnerName"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:innerName"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Method">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="method"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="methodProperty" eType="#//MethodProperty" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:methodProperty"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="parameter" eType="#//Parameter" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:parameter"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="methodAnnotation" eType="#//MethodAnnotation" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:methodAnnotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="frame" eType="#//Frame" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:frame"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="fieldInsn" eType="#//FieldInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:fieldInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="iincInsn" eType="#//IincInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:iincInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="insn" eType="#//Insn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:insn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="intInsn" eType="#//IntInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:intInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="invokeDynamicInsn" eType="#//InvokeDynamicInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:invokeDynamicInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="jumpInsn" eType="#//JumpInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:jumpInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="ldcInsn" eType="#//LdcInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:ldcInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="lookupSwitchInsn" eType="#//LookupSwitchInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:lookupSwitchInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="methodInsn" eType="#//MethodInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:methodInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="multiANewArrayInsn" eType="#//MultiANewArrayInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:multiANewArrayInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="tableSwitchInsn" eType="#//TableSwitchInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:tableSwitchInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typeInsn" eType="#//TypeInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typeInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="varInsn" eType="#//VarInsn" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:varInsn"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="label" eType="#//Label" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:label"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="insnAnnotation" eType="#//InsnAnnotation" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:insnAnnotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="tryCatchBlock" eType="#//TryCatchBlock" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:tryCatchBlock"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="tryCatchAnnotation" eType="#//TryCatchAnnotation" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:tryCatchAnnotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="localVariable" eType="#//LocalVariable" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:localVariable"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="localVariableAnnotation" eType="#//LocalVariableAnnotation" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:localVariableAnnotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="lineNumber" eType="#//LineNumber" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:lineNumber"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attribute" eType="#//Attribute" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:attribute"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="maxs" eType="#//Maxs" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:maxs"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="MethodProperty">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="methodProperty"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="access" eType="#//Access" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:access"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="signature" eType="#//Signature" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:signature"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="exceptionType" eType="#//ExceptionType" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:exceptionType"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Parameter">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="parameter"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="access" eType="#//Access" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:access"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="MethodAnnotation">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="methodAnnotation"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="annotation" eType="#//Annotation" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:annotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="annotableParameterCount" eType="#//AnnotableParameterCount" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:annotableParameterCount"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="parameterAnnotation" eType="#//ParameterAnnotation" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:parameterAnnotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typeAnnotation" eType="#//TypeAnnotation" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typeAnnotation"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attribute" eType="#//Attribute" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:attribute"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Maxs">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="maxs"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="maxStack" eType="#//MaxStack" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:maxStack"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="maxLocals" eType="#//MaxLocals" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:maxLocals"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="AnnotableParameterCount">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="annotableParameterCount"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="parameterCount" eType="#//ParameterCount" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:parameterCount"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="visible" eType="#//Visible" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:visible"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ParameterAnnotation">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="parameterAnnotation"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="parameter" eType="#//Parameter" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:parameter"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="visible" eType="#//Visible" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:visible"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Frame">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="frame"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="type_" eType="#//Type" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:type_"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="numLocal" eType="#//NumLocal" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:numLocal"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="local" eType="#//Local" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:local"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="numStack" eType="#//NumStack" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:numStack"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="stack" eType="#//Stack" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:stack"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="InsnAnnotation">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="insnAnnotation"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typeRef" eType="#//TypeRef" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typeRef"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typePath" eType="#//TypePath" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typePath"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="visible" eType="#//Visible" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:visible"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TryCatchBlock">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="tryCatchBlock"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="start" eType="#//Start" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:start"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="end" eType="#//End" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:end"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="handler" eType="#//Handler" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:handler"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="type_" eType="#//Type" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:type_"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TryCatchAnnotation">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="tryCatchAnnotation"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typeRef" eType="#//TypeRef" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typeRef"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typePath" eType="#//TypePath" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typePath"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="visible" eType="#//Visible" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:visible"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LocalVariable">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="localVariable"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="signature" eType="#//Signature" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:signature"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="start" eType="#//Start" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:start"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="end" eType="#//End" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:end"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="index" eType="#//Index" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:index"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LocalVariableAnnotation">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="localVariableAnnotation"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typeRef" eType="#//TypeRef" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typeRef"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="typePath" eType="#//TypePath" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:typePath"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="start" eType="#//Start" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:start"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="end" eType="#//End" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:end"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="index" eType="#//Index" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:index"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="visible" eType="#//Visible" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:visible"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LineNumber">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="lineNumber"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="line" eType="#//Line" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:line"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="start" eType="#//Start" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:start"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ExceptionType">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="exceptionType"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="ExceptionType"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:exceptionType"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Type">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="type_"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Type"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:type_"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="NumLocal">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="numLocal"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="NumLocal"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:numLocal"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Local">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="local"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Local"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:local"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="NumStack">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="numStack"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="NumStack"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:numStack"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Stack">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="stack"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Stack"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:stack"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Label">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="label"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Label"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:label"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Start">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="start"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Start"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:start"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="End">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="end"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="End"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:end"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Index">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="index"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Index"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:index"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Line">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="line"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Line"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:line"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Handler">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="handler"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Handler"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:handler"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="MaxStack">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="maxStack"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="MaxStack"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:maxStack"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="MaxLocals">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="maxLocals"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="MaxLocals"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:maxLocals"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ParameterCount">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="parameterCount"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="ParameterCount"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:parameterCount"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="FieldInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="fieldInsn"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="opcode" eType="#//Opcode" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:opcode"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="owner" eType="#//Owner" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:owner"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="IincInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="iincInsn"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="varIndex" eType="#//VarIndex" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:varIndex"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="increment" eType="#//Increment" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:increment"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="IntInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="intInsn"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="opcode" eType="#//Opcode" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:opcode"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="operand" eType="#//Operand" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:operand"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="InvokeDynamicInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="invokeDynamicInsn"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="bootstrapMethodHandle" eType="#//BootstrapMethodHandle" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:bootstrapMethodHandle"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="bootstrapMethodArgument" eType="#//BootstrapMethodArgument" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:bootstrapMethodArgument"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="JumpInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="jumpInsn"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="opcode" eType="#//Opcode" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:opcode"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="label" eType="#//Label" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:label"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LookupSwitchInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="lookupSwitchInsn"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="dflt" eType="#//Dflt" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:dflt"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="key" eType="#//Key" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:key"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="label" eType="#//Label" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:label"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="MethodInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="methodInsn"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="opcode" eType="#//Opcode" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:opcode"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="owner" eType="#//Owner" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:owner"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="isIface" eType="#//IsIface" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:isIface"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="MultiANewArrayInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="multiANewArrayInsn"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="numDimensions" eType="#//NumDimensions" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:numDimensions"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TableSwitchInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="tableSwitchInsn"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="min_" eType="#//Min" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:min_"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="max_" eType="#//Max" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:max_"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="dflt" eType="#//Dflt" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:dflt"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="label" eType="#//Label" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:label"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TypeInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="typeInsn"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="opcode" eType="#//Opcode" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:opcode"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="type_" eType="#//Type" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:type_"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="VarInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="varInsn"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="opcode" eType="#//Opcode" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:opcode"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="varIndex" eType="#//VarIndex" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:varIndex"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Opcode">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="opcode"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Opcode"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:opcode"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Operand">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="operand"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Operand"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:operand"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="VarIndex">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="varIndex"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="VarIndex"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:varIndex"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Increment">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="increment"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Increment"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:increment"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Insn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="insn"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Insn"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:insn"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="BootstrapMethodHandle">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="bootstrapMethodHandle"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="BootstrapMethodHandle"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:bootstrapMethodHandle"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="BootstrapMethodArgument">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="bootstrapMethodArgument"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="BootstrapMethodArgument"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:bootstrapMethodArgument"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LdcInsn">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="ldcInsn"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="LdcInsn"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:ldcInsn"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Dflt">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="dflt"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Dflt"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:dflt"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Key">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="key"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Key"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:key"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="IsIface">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="isIface"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="IsIface"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:isIface"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="NumDimensions">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="numDimensions"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="NumDimensions"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:numDimensions"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Min">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="min_"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Min"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:min_"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Max">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="max_"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Max"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:max_"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Module">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="module"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="moduleProperty" eType="#//ModuleProperty" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:moduleProperty"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="mainClass" eType="#//MainClass" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:mainClass"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="moduleBody" eType="#//ModuleBody" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:moduleBody"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ModuleProperty">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="moduleProperty"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="access" eType="#//Access" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:access"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="version" eType="#//Version" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:version"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ModuleBody">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="moduleBody"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="package" eType="#//Package" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:package"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="require" eType="#//Require" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:require"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="export" eType="#//Export" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:export"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="open_" eType="#//Open" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:open_"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="use" eType="#//Use" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:use"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="provide" eType="#//Provide" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:provide"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Export">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="export"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="package" eType="#//Package" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:package"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="access" eType="#//Access" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:access"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="moduleName" eType="#//ModuleName" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:moduleName"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Open">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="open_"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="export" eType="#//Export" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:export"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Provide">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="provide"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="service" eType="#//Service" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:service"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="provider" eType="#//Provider" upperBound="-1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:provider"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="MainClass">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="mainClass"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="MainClass"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:mainClass"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Package">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="package"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Package"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:package"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ModuleName">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="moduleName"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="ModuleName"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:moduleName"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Use">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="use"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Use"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:use"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Service">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="service"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Service"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:service"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Provider">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="provider"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Provider"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:provider"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Require">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="require"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="moduleName" eType="#//ModuleName" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:moduleName"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="access" eType="#//Access" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:access"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="version" eType="#//Version" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:version"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="NestHost">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="nestHost"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="NestHost"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:nestHost"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="NestMember">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="nestMember"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="NestMember"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:nestMember"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="OuterClass">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="outerClass"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="owner" eType="#//Owner" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:owner"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Owner">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="owner"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Owner"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:owner"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="PermittedSubclass">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="permittedSubclass"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="PermittedSubclass"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:permittedSubclass"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="RecordComponent">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="recordComponent"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="name" eType="#//Name" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:name"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="descriptor" eType="#//Descriptor" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:descriptor"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="signature" eType="#//Signature" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:signature"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Source">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="source"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="sourceName" eType="#//SourceName" lowerBound="1" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:sourceName"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="debug" eType="#//Debug" containment="true">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="ref:debug"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="SourceName">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="sourceName"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="SourceName"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:sourceName"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Debug">
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+      <details key="rule" value="debug"/>
+    </eAnnotations>
+    <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+      <details key="name" value="Debug"/>
+      <details key="kind" value="simple"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http://antlr2ecore/g4">
+        <details key="g4" value="simple:debug"/>
+      </eAnnotations>
+      <eAnnotations xsi:type="ecore:EAnnotation" source="http:///org/eclipse/emf/ecore/util/ExtendedMetaData">
+        <details key="name" value=":0"/>
+        <details key="kind" value="simple"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+</ecore:EPackage>

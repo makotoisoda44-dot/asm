@@ -1,0 +1,12 @@
+#!/bin/bash
+# ソースファイルをコンパイル
+javac -cp asm-9.11.1.jar *.java
+
+# クラスファイルをアーカイブ
+echo "Main-Class: BytecodeExtractor" > BytecodeExtractor.MF
+echo "Class-Path: " >> BytecodeExtractor.MF
+echo " asm-9.11.1.jar " >> BytecodeExtractor.MF
+jar cfm asmcli.jar BytecodeExtractor.MF *.class
+
+# 不要なファイルを削除
+rm *.class BytecodeExtractor.MF
